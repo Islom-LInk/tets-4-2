@@ -1,0 +1,12 @@
+{% if site_info %}
+    {% if site_info.logo %}
+        <img src="{{ site_info.logo.url }}" alt="Логотип">
+    {% endif %}
+    <h1>{{ site_info.title }}</h1>
+    <p>{{ site_info.description }}</p>
+    <p>Телефон: {{ site_info.phone_number }}</p>
+    <p>Email: {{ site_info.email }}</p>
+    <p>Адрес: {{ site_info.address }}</p>
+{% else %}
+    <p>Информация о сайте пока не заполнена.</p>
+{% endif %}
